@@ -48,12 +48,13 @@ This project involved real, documented engineering decisions and debugging — n
 
 Run the scripts in `sql/` in order:
 
-1. `01_database_and_staging.sql` — creates the database, staging table, and bulk-loads the CSV (update the file path first)
-2. `02_sampling.sql` — builds a manageable, user-preserving sample
-3. `03_clean_schema.sql` — creates Users, Transactions, Cities
-4. `04_populate_and_enrich.sql` — populates clean tables and adds city enrichment
-5. `05_synthetic_test_cases.sql` — plants labeled test cases for each detection rule
-6. `06_detection_queries.sql` — the three detection queries plus the combined `FlaggedTransactions` view
+1. `01_Database_And_Staging.sql` — creates the database, staging table, and bulk-loads the CSV (update the file path first)
+2. `02_Sampling.sql` — builds a manageable, user-preserving sample
+3. `03_Schema.sql` — creates Users, Transactions, Cities
+4. `04_Populate_and_Enrich.sql` — populates clean tables and adds city enrichment
+5. `05_Synthetic_Test_Cases.sql` — plants labeled test cases for each detection rule
+6. `06_Detection_Queries.sql` — the three detection queries (velocity, impossible travel, amount anomaly)
+7. `07_Combine_View.sql` — combines all three rules into the `FlaggedTransactions` view
 
 ## Results (on the sampled dataset)
 
